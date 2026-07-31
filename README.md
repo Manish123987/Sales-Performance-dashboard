@@ -3,7 +3,6 @@
 
 An interactive sales analytics dashboard tracking revenue, profit margin, and growth across regions and product categories — with live cross-filtering (click any region to filter the entire view).
 
-**[View the live dashboard](./index.html)** — open `index.html` in any browser, or enable GitHub Pages on this repo for a hosted link.
 
 ## Overview
 
