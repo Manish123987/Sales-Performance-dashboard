@@ -1,3 +1,4 @@
+<img width="1903" height="900" alt="{C473DFB9-4B9D-4592-B847-1BB0256036FB}" src="https://github.com/user-attachments/assets/9568bee7-0229-4865-9b0c-89daa34bfffb" />
 # Sales Performance Dashboard
 
 An interactive sales analytics dashboard tracking revenue, profit margin, and growth across regions and product categories — with live cross-filtering (click any region to filter the entire view).
